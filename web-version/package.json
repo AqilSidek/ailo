@@ -1,0 +1,14 @@
+{
+  "name": "vitamin-recommender-web",
+  "version": "1.0.0",
+  "description": "Web version of vitamin supplement recommendations app",
+  "main": "index.html",
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "serve": "npx serve ."
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "serve": "^14.2.0"
+  }
+}
